@@ -1,0 +1,3 @@
+Ambar Puspa Galih Vita Indonesia  To display citations, wrap your text in ?? (two question marks).
+
+To display edit marks such as deleted text (strikethrough) or inserted text (underlined text), wrap your text in - (minuses) or + (pluses). For example -mytext- will be rendered as mytext and +mytext+ will be rendered as mytext
